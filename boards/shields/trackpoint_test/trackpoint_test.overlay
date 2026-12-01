@@ -5,6 +5,15 @@
  */
 
 #include <dt-bindings/zmk/matrix_transform.h>
+#include <zephyr/dt-bindings/regulator/nrf5x.h>
+
+/*
+ * Forzar modo LDO en reg1 para evitar fallos de arranque en clones
+ * ProMicro/SuperMini nRF52840 sin inductor DCDC o con etapa DCDC dañada.
+ */
+&reg1 {
+    regulator-initial-mode = <NRF5X_REG_MODE_LDO>;
+};
 
 / {
     chosen {

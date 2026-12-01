@@ -1,0 +1,2 @@
+config SHIELD_PROMICRO_USB_TEST
+    def_bool $(shields_list_contains,promicro_usb_test)

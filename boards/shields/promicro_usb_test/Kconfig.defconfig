@@ -1,0 +1,6 @@
+if SHIELD_PROMICRO_USB_TEST
+
+config ZMK_KEYBOARD_NAME
+    default "ProMicro USB Test"
+
+endif

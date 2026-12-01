@@ -2,6 +2,10 @@
 ---
 include:
   - board: nice_nano//zmk
+    shield: promicro_usb_test
+    snippet: zmk-usb-logging
+
+  - board: nice_nano//zmk
     shield: trackpoint_test
     snippet: zmk-usb-logging
 
