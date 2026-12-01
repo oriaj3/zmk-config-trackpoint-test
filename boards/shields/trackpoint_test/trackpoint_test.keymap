@@ -1,0 +1,19 @@
+/*
+ * Keymap mínimo de 1x1 sin pulsadores físicos para compilación del shield
+ * de prueba del TrackPoint Lenovo T460s.
+ */
+
+#include <behaviors.dtsi>
+#include <dt-bindings/zmk/keys.h>
+
+/ {
+    keymap {
+        compatible = "zmk,keymap";
+
+        default_layer {
+            bindings = <
+                &none
+            >;
+        };
+    };
+};

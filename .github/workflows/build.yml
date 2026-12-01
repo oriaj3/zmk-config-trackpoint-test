@@ -1,0 +1,6 @@
+on: [push, pull_request, workflow_dispatch]
+
+jobs:
+  build:
+    # Debe coincidir con la revisión de ZMK en config/west.yml
+    uses: zmkfirmware/zmk/.github/workflows/build-user-config.yml@main

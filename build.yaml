@@ -1,0 +1,9 @@
+# Matriz de compilación para GitHub Actions
+---
+include:
+  - board: nice_nano//zmk
+    shield: trackpoint_test
+    snippet: zmk-usb-logging
+
+  - board: nice_nano//zmk
+    shield: settings_reset

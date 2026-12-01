@@ -1,0 +1,9 @@
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Local build dirs
+/.zmk/
+/.build/
+/build/
+/firmware/
