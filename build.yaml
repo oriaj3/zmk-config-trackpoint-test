@@ -6,4 +6,10 @@ include:
     snippet: zmk-usb-logging
 
   - board: nice_nano//zmk
+    shield: trackpoint_test
+    snippet: zmk-usb-logging
+    cmake-args: -DCONFIG_ZMK_LOGGING_MINIMAL=n
+    artifact-name: trackpoint_test_dbg-nice_nano_zmk
+
+  - board: nice_nano//zmk
     shield: settings_reset
